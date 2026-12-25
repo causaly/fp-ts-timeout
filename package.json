@@ -78,7 +78,7 @@
     "rimraf": "^5.0.10",
     "tsup": "^8.5.1",
     "typescript": "^5.9.3",
-    "vitest": "^3.0.8"
+    "vitest": "^4.0.0"
   },
   "peerDependencies": {
     "fp-ts": "^2.16.9"
